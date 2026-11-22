@@ -35,7 +35,7 @@ GitHub에서 `index.html` 을 누르면 책 대신 코드가 보입니다. 책�
 - **발음 표기**는 en.wiktionary 튀르키예어 발음 틀의 값을 표제어마다 출처와 함께 옮기고, 장음과 강세는 TDK 『Güncel Türkçe Sözlük』의 발음 칸과 대조했습니다. 사전의 뜻풀이 문장은 옮기지 않았습니다.
 - **독립 AI 검토**(Codex, 여섯 차례)의 지적을 원문으로 다시 확인해 반영했습니다. 확인하지 못한 서술은 싣지 않았습니다.
 - **원어민 확인은 거치지 않았습니다.** 원문 인용과 달리 엮은이가 지은 예문·대화·이메일 서식은 표현이 어색할 수 있습니다. 어색한 곳을 알려 주시면 고치겠습니다.
-- **합성음**은 기계 합성음입니다. Piper의 `tr_TR-dfki-medium` 목소리(rhasspy/piper-voices)로 읽혔습니다. 이 목소리의 학습 데이터는 DFKI GmbH의 튀르키예어 음성 자료(marytts/dfki-ot-data, © 2009 DFKI GmbH, CC BY-NC-SA 4.0)이고, 모델은 미국 영어 lessac 목소리에서 미세조정한 것입니다. 곡절 부호가 붙은 낱말(hâkim 등)은 합성기가 부호를 읽지 못해 음소를 직접 넣었습니다.
+- **합성음**은 기계 합성음입니다. Piper의 `tr_TR-dfki-medium` 목소리(rhasspy/piper-voices)로 읽혔습니다. 이 목소리의 학습 데이터는 DFKI GmbH의 튀르키예어 음성 자료(marytts/dfki-ot-data, © 2009 DFKI GmbH, CC BY-NC-SA 4.0)입니다. 이 목소리는 영어 lessac 목소리에서 미세조정한 것이고(모델 카드), lessac의 학습 자료(Blizzard Challenge 2013)는 연구 목적으로만 이용이 허락된 자료입니다. Piper 프로젝트는 목소리 모델에 스스로 이용 허락을 주지도, 제한을 더하지도 않는다고 밝힙니다. 그래서 이 자료집의 음성은 CC BY-NC 4.0의 대상이 아닙니다. 이 책으로 공부하는 데 쓰는 것 말고, 따로 떼어 다시 배포하거나 상업적으로 쓰는 일은 엮은이가 허락할 수 있는 것이 아닙니다. 곡절 부호가 붙은 낱말(hâkim 등)은 합성기가 부호를 읽지 못해 음소를 직접 넣었습니다.
 
 ## 인용
 
@@ -43,7 +43,7 @@ GitHub에서 `index.html` 을 누르면 책 대신 코드가 보입니다. 책�
 
 ## 이용 허락
 
-엮은이에게 권리가 있는 부분은 [CC BY-NC 4.0](LICENSE)입니다. 튀르키예 법령 문언은 튀르키예 저작권법(FSEK) 31조(공식 공포된 법령의 자유 이용)에 따라 옮겼습니다. 합성음에는 위 학습 데이터의 조건(CC BY-NC-SA 4.0)이 함께 붙습니다. 이 책은 위 기관들이 만들거나 승인한 것이 아닙니다.
+엮은이에게 권리가 있는 부분은 [CC BY-NC 4.0](LICENSE)입니다. 튀르키예 법령 문언은 튀르키예 저작권법(FSEK) 31조(공식 공포된 법령의 자유 이용)에 따라 옮겼습니다. 합성음의 이용 조건은 위 「어떻게 만들었나」에 적은 대로이고, Anki 덱의 소리 파일도 같습니다. 이 책은 위 기관들이 만들거나 승인한 것이 아닙니다.
 
 ## 일러두기
 
@@ -81,7 +81,7 @@ The Turkish Civil Code and Code of Obligations were adopted in 1926 from the Swi
 - **Pronunciation** follows the values of the Turkish pronunciation template on en.wiktionary, cited per headword, with vowel length and stress checked against the pronunciation field of the TDK dictionary. Dictionary definitions were not copied.
 - **An independent AI review** (Codex, six rounds) was reflected after each point was rechecked against the sources. Statements that could not be confirmed were left out.
 - **No native speaker has reviewed the book.** Unlike the quoted texts, the example sentences, dialogues, and email templates written by the compiler may sound unnatural. Corrections are welcome.
-- **Audio** is machine-synthesized with the Piper voice `tr_TR-dfki-medium` (rhasspy/piper-voices). Its training data is the Turkish speech database of DFKI GmbH (marytts/dfki-ot-data, © 2009 DFKI GmbH, CC BY-NC-SA 4.0), and the model was fine-tuned from the U.S. English lessac voice. Words with a circumflex (such as hâkim) were given phonemes by hand because the synthesizer ignores the mark.
+- **Audio** is machine-synthesized with the Piper voice `tr_TR-dfki-medium` (rhasspy/piper-voices). Its training data is the Turkish speech database of DFKI GmbH (marytts/dfki-ot-data, © 2009 DFKI GmbH, CC BY-NC-SA 4.0). The voice was fine-tuned from the U.S. English lessac voice (model card), whose training data (Blizzard Challenge 2013) is licensed for research purposes only, and the Piper project states that it grants no license of its own over voice models and adds no restriction of its own. The audio in this handbook is therefore not covered by CC BY-NC 4.0: apart from using it to study with this book, redistributing it separately or using it commercially is not something the compiler is in a position to permit. Words with a circumflex (such as hâkim) were given phonemes by hand because the synthesizer ignores the mark.
 
 ## Citation
 
@@ -89,7 +89,7 @@ Bowon Kwon (comp.), *Gereği düşünüldü: Legal Turkish through the statutes*
 
 ## License
 
-The parts in which the compiler holds rights are licensed under [CC BY-NC 4.0](LICENSE). Turkish statutory texts are reproduced under article 31 of the Turkish copyright act (FSEK), which allows free use of officially promulgated legislation. The synthesized audio also carries the terms of its training data (CC BY-NC-SA 4.0). This book was not made or endorsed by any of the institutions named above.
+The parts in which the compiler holds rights are licensed under [CC BY-NC 4.0](LICENSE). Turkish statutory texts are reproduced under article 31 of the Turkish copyright act (FSEK), which allows free use of officially promulgated legislation. The terms for the synthesized audio are as described under “How it was made” above, and the same applies to the sound files in the Anki deck. This book was not made or endorsed by any of the institutions named above.
 
 ## Note
 
